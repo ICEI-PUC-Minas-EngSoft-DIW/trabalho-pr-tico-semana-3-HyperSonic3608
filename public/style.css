@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+body {
+    background: gainsboro;
+    font-family: 'DM Sans', sans-serif;
+    color: black;
+    display: grid;
+    justify-content: center;
+    padding: 40px 16px;
+    font-size: 13px;
+}
+
+.pagina {
+    background: white;
+    width: 100%;
+    max-width: 1150px;
+    box-shadow: 0 4px 40px rgba(0, 0, 0, 0.12);
+    border-radius: 15px;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 4fr 1fr 3fr;
+    border-bottom: 1px solid black;
+}
+
+.header-nome {
+    padding: 44px 40px 0px;
+}
+
+.header-nome h1 {
+    font-family: sans-serif;
+    font-weight: 300;
+    font-size: 45px;
+    line-height: 1.1;
+    color: black;
+}
+
+#idade {
+    margin-top: 8px;
+    color: rgb(67, 67, 67);
+}
+
+.header-img{
+    padding: 44px 40px 36px;
+    max-height: 250px;
+    max-width: 250px;
+    border-right: 1px solid silver;
+}
+
+.header-img img{
+    max-height: 100%;
+    border-radius: 15px;
+}
+
+.header-contatos {
+    padding: 75px 40px 0px;
+}
+
+.lista-contatos {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lista-contatos li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: rgb(67, 67, 67);
+}
+
+.lista-contatos li .icone {
+    width: 16px;
+    text-align: center;
+    color: black;
+    flex-shrink: 0;
+}
+
+.lista-contatos li a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.info {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+}
+
+.coluna-esquerda {
+    border-right: 1px solid silver;
+}
+
+section {
+    padding: 32px 40px;
+    border-bottom: 1px solid silver;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+.section-titulo {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 1.44px;
+    text-transform: uppercase;
+    color: black;
+    margin-bottom: 22px;
+}
+
+.edu-item {
+    margin-bottom: 20px;
+}
+
+.edu-item:last-child {
+    margin-bottom: 0;
+}
+
+.edu-periodo {
+    font-size: 12.5px;
+    color: gray;
+    font-weight: 500;
+    margin-bottom: 3px;
+}
+
+.edu-escola {
+    font-weight: 500;
+    color: black;
+    line-height: 1.35;
+    margin-bottom: 3px;
+}
+
+.edu-curso {
+    font-size: 12.75px;
+    color: gray;
+}
+
+.lista{
+    list-style-position: inside;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.tipo-circulo{
+    list-style-type: circle;
+}
+
+.tipo-ponto{
+    list-style-type: disc;
+}
+
+.lista li {
+    color: black;
+    position: relative;
+    line-height: 1.25;
+}
+
+.lista li a {
+    color: rgb(67, 67, 67);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    margin-left: 4px;
+}
+
+.github-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+    text-decoration: none;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+}
+
+.github-link a {
+    color: rgb(67, 67, 67);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}

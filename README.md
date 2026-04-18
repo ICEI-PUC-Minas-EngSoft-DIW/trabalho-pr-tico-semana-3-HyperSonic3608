@@ -1,9 +1,9 @@
-# Trabalho Prático - Semanas 3 e 4
+# Trabalho Prático - Semana 3
 
 ## Informações Gerais
-- Nome: 
-- Matricula:
+- Nome: Davi Emanuel Moreira Sollar
+- Matricula: 928617
 
 ## Print da tela da página criada (Curriculum Vitae)
 
-`<Coloque aqui o print da tela do Curriculum Vitae>`
+![Print Site](images/print.png)
